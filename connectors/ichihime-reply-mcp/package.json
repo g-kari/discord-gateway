@@ -13,7 +13,7 @@
     "build:shared": "esbuild src/shared-worker.mjs --bundle --format=esm --platform=browser --conditions=workerd --external:cloudflare:* --external:node:* --outfile=dist/shared-worker.mjs"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "1.2.4",
+    "@cloudflare/workers-oauth-provider": "1.5.0",
     "@modelcontextprotocol/server": "2.4.0",
     "agents": "0.33.0",
     "jose": "6.2.15",
